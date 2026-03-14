@@ -1,0 +1,92 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800&family=DM+Sans:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 30 25% 92%;
+    --foreground: 150 30% 12%;
+
+    --card: 30 20% 97%;
+    --card-foreground: 150 30% 12%;
+
+    --popover: 30 20% 97%;
+    --popover-foreground: 150 30% 12%;
+
+    --primary: 155 45% 28%;
+    --primary-foreground: 30 20% 97%;
+
+    --secondary: 30 30% 80%;
+    --secondary-foreground: 150 30% 12%;
+
+    --muted: 30 15% 88%;
+    --muted-foreground: 150 10% 40%;
+
+    --accent: 155 45% 28%;
+    --accent-foreground: 30 20% 97%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 30 15% 78%;
+    --input: 30 15% 82%;
+    --ring: 155 45% 28%;
+
+    --radius: 1rem;
+
+    --gradient-primary: linear-gradient(135deg, hsl(155 45% 28%), hsl(165 40% 35%));
+    --gradient-accent: linear-gradient(135deg, hsl(30 25% 92%), hsl(25 30% 85%));
+    --gradient-hero: linear-gradient(160deg, hsl(30 25% 92%) 0%, hsl(28 22% 88%) 50%, hsl(25 20% 85%) 100%);
+    --shadow-glow: 0 0 40px -10px hsl(155 45% 28% / 0.3);
+    --shadow-card: 0 8px 30px -8px hsl(0 0% 0% / 0.08);
+
+    --sidebar-background: 30 20% 97%;
+    --sidebar-foreground: 150 30% 12%;
+    --sidebar-primary: 155 45% 28%;
+    --sidebar-primary-foreground: 30 20% 97%;
+    --sidebar-accent: 30 15% 92%;
+    --sidebar-accent-foreground: 150 30% 12%;
+    --sidebar-border: 30 15% 82%;
+    --sidebar-ring: 155 45% 28%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-body antialiased;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+@layer utilities {
+  .text-gradient {
+    @apply bg-clip-text text-transparent;
+    background-image: var(--gradient-primary);
+  }
+
+  .text-gradient-accent {
+    @apply bg-clip-text text-transparent;
+    background-image: var(--gradient-accent);
+  }
+
+  .glass {
+    @apply bg-card/80 backdrop-blur-xl border border-border/50 shadow-lg;
+  }
+
+  .glow {
+    box-shadow: var(--shadow-glow);
+  }
+
+  .card-shadow {
+    box-shadow: var(--shadow-card);
+  }
+}
