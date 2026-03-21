@@ -1,15 +1,8 @@
 import { motion } from "framer-motion";
 import { BookOpenText, PenLine, CookingPot, Leaf, Pencil, Gamepad2, Film, Globe, LinkIcon } from "lucide-react";
-import decoDragonReading from "@/assets/deco-dragon-reading.png";
 import decoDragonCooking from "@/assets/deco-dragon-cooking.png";
-import decoLeaves from "@/assets/deco-leaves.png";
-import decoQuill from "@/assets/deco-quill.png";
-import decoFox from "@/assets/deco-fox.jpg";
-import decoDragonSleeping from "@/assets/deco-dragon-sleeping.jpg";
 import decoDragonChess from "@/assets/deco-dragon-chess.png";
-import decoDragonSketch from "@/assets/deco-dragon-sketch.png";
 import decoTravel from "@/assets/deco-travel.png";
-import decoStars from "@/assets/deco-stars.png";
 
 const hobbies = [
   {
@@ -66,17 +59,9 @@ const Personal = () => {
   return (
     <section id="personal" className="py-24 bg-card relative overflow-hidden">
       {/* Decorative illustrations - bigger and more visible */}
-      <img src={decoDragonSleeping} alt="" loading="lazy" className="absolute top-8 right-6 w-44 opacity-[0.35] pointer-events-none select-none dark:invert" />
-      <img src={decoFox} alt="" loading="lazy" className="absolute top-1/4 left-4 w-36 opacity-[0.35] pointer-events-none select-none dark:invert" />
-      <img src={decoLeaves} alt="" loading="lazy" className="absolute top-1/2 right-12 w-36 opacity-[0.30] pointer-events-none select-none -translate-y-1/2 rotate-12 dark:invert" />
-      <img src={decoQuill} alt="" loading="lazy" className="absolute bottom-32 right-1/4 w-28 opacity-[0.35] pointer-events-none select-none rotate-[-15deg] dark:invert" />
+      <img src={decoDragonChess} alt="" loading="lazy" className="absolute top-8 right-6 w-44 opacity-[0.35] pointer-events-none select-none dark:invert" />
       <img src={decoDragonCooking} alt="" loading="lazy" className="absolute bottom-8 left-8 w-40 opacity-[0.35] pointer-events-none select-none dark:invert" />
-      <img src={decoDragonChess} alt="" loading="lazy" className="absolute bottom-1/3 right-4 w-36 opacity-[0.30] pointer-events-none select-none dark:invert" />
-      <img src={decoDragonSketch} alt="" loading="lazy" className="absolute top-2/3 left-1/3 w-32 opacity-[0.30] pointer-events-none select-none rotate-6 dark:invert" />
       <img src={decoTravel} alt="" loading="lazy" className="absolute bottom-12 right-8 w-28 opacity-[0.30] pointer-events-none select-none dark:invert" />
-      <img src={decoStars} alt="" loading="lazy" className="absolute top-16 left-1/3 w-24 opacity-[0.35] pointer-events-none select-none dark:invert" />
-      <img src={decoDragonReading} alt="" loading="lazy" className="absolute top-1/3 right-1/3 w-32 opacity-[0.30] pointer-events-none select-none rotate-[-8deg] dark:invert" />
-
       <div className="container relative z-10">
         <motion.div
           initial={{ opacity: 0, y: 30 }}

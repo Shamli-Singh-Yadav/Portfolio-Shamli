@@ -1,7 +1,6 @@
 import { motion } from "framer-motion";
 import { Headphones } from "lucide-react";
 import decoDragonMusic from "@/assets/deco-dragon-music.png";
-import decoStars from "@/assets/deco-stars.png";
 import decoHeadphones from "@/assets/deco-headphones.png";
 
 const Playlist = () => {
@@ -11,11 +10,6 @@ const Playlist = () => {
         src={decoDragonMusic}
         alt=""
         className="absolute top-8 left-6 w-40 opacity-[0.35] pointer-events-none select-none -rotate-6 dark:invert"
-      />
-      <img
-        src={decoStars}
-        alt=""
-        className="absolute top-12 right-8 w-28 opacity-[0.35] pointer-events-none select-none dark:invert"
       />
       <img
         src={decoHeadphones}
