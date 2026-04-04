@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import { Github, ArrowRight, ExternalLink } from "lucide-react";
+import { Github, ExternalLink } from "lucide-react";
 
 const projects = [
   {
@@ -9,7 +9,7 @@ const projects = [
     tags: ["React.js", "Node.js", "Express.js", "MongoDB"],
     liveUrl: "https://travelnest-k5yi.onrender.com/listings",
     githubUrl: "https://github.com/Shamli-Singh-Yadav/travelnest",
-    videoUrl: "/videos/travelnest.mp4",
+    imageUrl: "/images/travelnest.png",
     featured: true,
   },
   {
@@ -19,7 +19,7 @@ const projects = [
     tags: ["HTML5", "CSS3", "JavaScript"],
     liveUrl: "https://shamli-singh-yadav.github.io/simon_say_game/",
     githubUrl: "https://github.com/Shamli-Singh-Yadav/simon_say_game",
-    videoUrl: "/videos/simon_say_game.mp4",
+    imageUrl: "/images/simon_say_game.png",
     featured: true,
   },
   {
@@ -29,7 +29,7 @@ const projects = [
     tags: ["React.js", "REST API"],
     liveUrl: "https://weather-info-y96t.onrender.com/",
     githubUrl: "https://github.com/Shamli-Singh-Yadav/Weather_info",
-    videoUrl: "/videos/weather_info_app.mp4",
+    imageUrl: "/images/weather_info_app.png",
     featured: false,
   },
   {
@@ -39,7 +39,7 @@ const projects = [
     tags: ["Appwrite", "JavaScript"],
     liveUrl: "https://the-givers-spot.appwrite.network/",
     githubUrl: "https://github.com/Shamli-Singh-Yadav/The-Givers-Spot",
-    videoUrl: "/videos/the_givers_spot.mp4",
+    imageUrl: "/images/the_givers_spot.png",
     featured: false,
   },
   {
@@ -49,7 +49,7 @@ const projects = [
     tags: ["HTML5", "CSS3", "JavaScript"],
     liveUrl: "https://shamli-singh-yadav.github.io/spotify-clone/",
     githubUrl: "https://github.com/Shamli-Singh-Yadav/spotify-clone",
-    videoUrl: "/videos/spotify_clone.mp4",
+    imageUrl: "/images/spotify_clone.png",
     featured: false,
   },
 ];
@@ -85,23 +85,18 @@ const Projects = () => {
                 project.featured ? "md:col-span-2 lg:col-span-1" : ""
               }`}
             >
-              {/* Video / Preview area */}
+              {/* Image Preview */}
               <div className="aspect-video bg-muted/50 overflow-hidden relative">
-                {project.videoUrl ? (
-                  <video
-                    src={project.videoUrl}
+                {project.imageUrl ? (
+                  <img
+                    src={project.imageUrl}
+                    alt={project.title}
                     className="w-full h-full object-cover"
-                    muted
-                    loop
-                    playsInline
-                    preload="none"
-                    onMouseOver={(e) => (e.target as HTMLVideoElement).play()}
-                    onMouseOut={(e) => (e.target as HTMLVideoElement).pause()}
                   />
                 ) : (
                   <div className="w-full h-full flex items-center justify-center bg-gradient-to-br from-primary/5 to-accent/10">
                     <span className="text-muted-foreground text-sm">
-                      Hover for preview
+                      No preview available
                     </span>
                   </div>
                 )}
